@@ -51,7 +51,17 @@ Retail-Decision-Intelligence-Platform/
 
 ## System Architecture
 
-![Retail Decision Intelligence Architecture](docs/retail_architecture.png)
+## Power BI Dashboard
+
+The interactive dashboard provides insights into retail sales performance, customer segmentation, product performance and revenue anomalies.
+
+![Retail Power BI Dashboard](power-bi/retail_dashboard.png)
+
+## Project Documentation
+
+- [Business Insights and Results](docs/business_insights.md)
+- [Databricks Genie Agent](docs/genie_agent.md)
+- [Project Documentation](docs/README.md)
 
 ## Project Workflow
 
