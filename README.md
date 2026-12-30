@@ -49,6 +49,10 @@ Retail-Decision-Intelligence-Platform/
 - Detect unusual revenue changes.
 - Analyze sales, returns and customer segmentation coverage.
 
+## System Architecture
+
+![Retail Decision Intelligence Architecture](docs/retail_architecture.png)
+
 ## Project Workflow
 
 AWS S3 → Databricks Bronze → Silver → Gold → Power BI & Databricks Genie
