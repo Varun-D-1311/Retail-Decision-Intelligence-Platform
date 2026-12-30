@@ -51,6 +51,8 @@ Retail-Decision-Intelligence-Platform/
 
 ## System Architecture
 
+![System Architecture](docs/retail_architecture.png)
+
 ## Power BI Dashboard
 
 The interactive dashboard provides insights into retail sales performance, customer segmentation, product performance and revenue anomalies.
